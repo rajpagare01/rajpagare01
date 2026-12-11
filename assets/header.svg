@@ -1,60 +1,380 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Raj Pagare — Java Backend Developer</title>
-  <desc id="desc">Open to software development roles. Java, Spring Boot, microservices and system design.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="heroTitle heroDesc" fill="none">
+  <title id="heroTitle">Raj Pagare — Java Backend Developer</title>
+  <desc id="heroDesc">Futuristic animated hero banner for Raj Pagare specializing in Microservices, Distributed Systems, and System Design.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1822"/><stop offset="1" stop-color="#101D28"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="#0D9488" stop-opacity=".25"/><stop offset="1" stop-color="#0D9488" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8DABB8" opacity=".16"/></pattern>
-    <style>
-      text {font-family: Arial, sans-serif}
-      .mono {font-family: Consolas, 'Liberation Mono', monospace}
-      @keyframes status {50% {opacity:.38}}
-      @keyframes stream {to {stroke-dashoffset:-26}}
-      @media (prefers-reduced-motion:no-preference) {
-        .pulse {animation:status 2.6s ease-in-out infinite}
-        .stream {animation:stream 2s linear infinite}
-      }
-    </style>
+    <!-- Deep Navy Atmospheric Canvas -->
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040712" />
+      <stop offset="50%" stop-color="#070C1D" />
+      <stop offset="100%" stop-color="#0A1026" />
+    </linearGradient>
+
+    <!-- Animated Gradient Typography -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="28%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#A78BFA" />
+      <stop offset="82%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animate attributeName="x1" values="0%;-100%;0%" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;100%;200%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Neon Glass Border Gradient -->
+    <linearGradient id="cardBorderGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.25" />
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="690" y1="30" x2="1158" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.8" />
+    </linearGradient>
+
+    <linearGradient id="streamGrad" x1="570" y1="180" x2="692" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+
+    <!-- Atmospheric Nebula Glows -->
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Tech Grid Pattern -->
+    <pattern id="heroGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#22D3EE" stroke-opacity="0.055" stroke-width="1" />
+      <circle cx="0" cy="0" r="1" fill="#8B5CF6" fill-opacity="0.18" />
+    </pattern>
+
+    <!-- Clips -->
+    <clipPath id="outerClip">
+      <rect x="0" y="0" width="1200" height="360" rx="18" />
+    </clipPath>
+
+    <clipPath id="termClip">
+      <rect x="690" y="30" width="468" height="300" rx="14" />
+    </clipPath>
   </defs>
-  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg)" stroke="#26404A" stroke-width="2"/>
-  <circle cx="1000" cy="165" r="300" fill="url(#halo)"/>
-  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#dots)"/>
-  <rect x="44" y="44" width="251" height="32" rx="16" fill="#103B36" stroke="#246C60"/>
-  <circle class="pulse" cx="61" cy="60" r="5" fill="#6EE7B7"/>
-  <text x="75" y="65" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#A7F3D0">OPEN TO DEVELOPER ROLES</text>
-  <text x="42" y="143" font-size="68" font-weight="700" letter-spacing="-2" fill="#F4F8FA">Raj Pagare</text>
-  <text x="45" y="183" font-size="28" font-weight="bold" fill="#5EEAD4">Java Backend Developer</text>
-  <text x="45" y="213" font-size="17" fill="#BCCDD6">Microservices  ·  Distributed systems  ·  System design</text>
-  <g font-size="15" fill="#DDE9ED" text-anchor="middle">
-    <rect x="45" y="251" width="89" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="89.5" y="272">Java 21</text>
-    <rect x="144" y="251" width="115" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="201.5" y="272">Spring Boot</text>
-    <rect x="269" y="251" width="117" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="327.5" y="272">PostgreSQL</text>
-    <rect x="396" y="251" width="105" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="448.5" y="272">RabbitMQ</text>
-    <rect x="511" y="251" width="83" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="552.5" y="272">Docker</text>
+
+  <style>
+    .sans {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes entranceSlide {
+      from { opacity: 0.85; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0px); }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(0.86); }
+    }
+
+    @keyframes pulseRing {
+      0% { opacity: 0.8; transform: scale(1); }
+      80%, 100% { opacity: 0; transform: scale(2.4); }
+    }
+
+    @keyframes streamDash {
+      to { stroke-dashoffset: -36; }
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes gridShift {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-12px, -8px); }
+    }
+
+    .entrance { animation: entranceSlide 0.7s ease-out both; }
+    .float-term { animation: floatSlow 6s ease-in-out infinite; }
+    .dot-core { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+    .dot-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2s ease-out infinite; }
+    .stream { stroke-dasharray: 6 6; animation: streamDash 1.5s linear infinite; }
+    .cursor { animation: blinkCursor 1s steps(1, end) infinite; }
+    .grid-drift { animation: gridShift 14s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .entrance, .float-term, .dot-core, .dot-ring, .stream, .cursor, .grid-drift {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Clipped Atmospheric Canvas -->
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="1200" height="360" fill="url(#heroBg)" />
+    <g class="grid-drift">
+      <rect x="-24" y="-24" width="1248" height="408" fill="url(#heroGrid)" />
+    </g>
+
+    <!-- Diffused Neon Nebulas -->
+    <circle cx="190" cy="80" r="280" fill="url(#cyanGlow)" />
+    <circle cx="565" cy="180" r="230" fill="url(#violetGlow)" />
+    <circle cx="1010" cy="110" r="270" fill="url(#cyanGlow)" />
+    <circle cx="940" cy="310" r="220" fill="url(#amberGlow)" />
+
+    <!-- Moving Particles -->
+    <circle r="2.2" fill="#22D3EE" opacity="0.7">
+      <animateMotion dur="11s" repeatCount="indefinite" path="M 60,310 Q 220,250 380,290 T 660,240" />
+      <animate attributeName="opacity" values="0;0.85;0.85;0" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <circle r="1.8" fill="#A78BFA" opacity="0.7">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M 480,35 Q 540,90 610,60 T 720,45" />
+      <animate attributeName="opacity" values="0;0.8;0.8;0" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2" fill="#38BDF8" opacity="0.6">
+      <animateMotion dur="13s" repeatCount="indefinite" path="M 1180,280 Q 1020,340 840,320 T 520,340" />
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="13s" repeatCount="indefinite" />
+    </circle>
+    <circle r="1.6" fill="#F59E0B" opacity="0.65">
+      <animateMotion dur="8s" repeatCount="indefinite" path="M 280,40 C 340,70 400,20 470,55" />
+      <animate attributeName="opacity" values="0;0.7;0.7;0" dur="8s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Circuit Lines & Flowing Data Streams (Orbital Core -> Terminal) -->
+    <g stroke-width="1.6" fill="none">
+      <path d="M 605,130 C 645,130 652,110 690,110" stroke="#1E293B" />
+      <path d="M 622,180 C 655,180 658,180 690,180" stroke="#1E293B" />
+      <path d="M 605,230 C 645,230 652,250 690,250" stroke="#1E293B" />
+
+      <path id="netPath1" d="M 605,130 C 645,130 652,110 690,110" stroke="url(#streamGrad)" class="stream" opacity="0.85" />
+      <path id="netPath2" d="M 622,180 C 655,180 658,180 690,180" stroke="#22D3EE" class="stream" opacity="0.9" />
+      <path id="netPath3" d="M 605,230 C 645,230 652,250 690,250" stroke="#8B5CF6" class="stream" opacity="0.85" />
+    </g>
+
+    <!-- Animated Data Packets into Terminal -->
+    <circle r="3" fill="#22D3EE">
+      <animateMotion dur="2.1s" repeatCount="indefinite" path="M 605,130 C 645,130 652,110 690,110" />
+    </circle>
+    <circle r="3.2" fill="#38BDF8">
+      <animateMotion dur="1.7s" repeatCount="indefinite" path="M 622,180 C 655,180 658,180 690,180" />
+    </circle>
+    <circle r="3" fill="#A78BFA">
+      <animateMotion dur="2.4s" repeatCount="indefinite" path="M 605,230 C 645,230 652,250 690,250" />
+    </circle>
   </g>
-  <path d="M630 42V298" stroke="#49606A" opacity=".55"/>
-  <g transform="translate(665 38)">
-    <text x="0" y="15" font-size="12" letter-spacing="1.7" font-weight="bold" fill="#86B7B5" class="mono">ENGINEERING FOCUS</text>
-    <rect x="0" y="34" width="488" height="222" rx="16" fill="#0D1B24" stroke="#37525D"/>
-    <text x="22" y="62" class="mono" font-size="12" fill="#8EA6AE">01 / BACKEND SYSTEMS</text>
-    <g stroke="#518D89" stroke-width="2" fill="none">
-      <path d="M91 116H166M305 116H344M236 140V177H122V185M236 177H366V185"/>
-      <path class="stream" d="M91 116H166M305 116H344M236 140V177H122V185M236 177H366V185" stroke="#5EEAD4" stroke-dasharray="7 6" opacity=".85"/>
+
+  <!-- Crisp Outer Neon Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="17.25" stroke="url(#cardBorderGrad)" stroke-width="1.5" />
+
+  <!-- LEFT IDENTITY CLUSTER -->
+  <g class="entrance">
+    <!-- Pulsating Open To Work Badge -->
+    <rect x="44" y="38" width="246" height="30" rx="15" fill="#0D192B" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.1" />
+    <circle cx="62" cy="53" r="4" fill="#10B981" class="dot-ring" />
+    <circle cx="62" cy="53" r="4" fill="#34D399" class="dot-core" />
+    <text x="76" y="57" class="mono" font-size="10.8" font-weight="700" letter-spacing="1.0" fill="#6EE7B7">OPEN TO WORK • BACKEND</text>
+
+    <!-- Animated Gradient Name -->
+    <text x="42" y="128" class="sans" font-size="58" font-weight="800" letter-spacing="-1.8" fill="url(#nameGrad)">Raj Pagare</text>
+
+    <!-- Role Title -->
+    <text x="44" y="166" class="sans" font-size="22" font-weight="700" fill="#E2E8F0">Java Backend Developer</text>
+
+    <!-- Specialization -->
+    <text x="44" y="196" class="sans" font-size="14.5" font-weight="500" fill="#94A3B8">
+      Microservices <tspan fill="#22D3EE" font-weight="700"> | </tspan> Distributed Systems <tspan fill="#A78BFA" font-weight="700"> | </tspan> System Design
+    </text>
+
+    <!-- Glowing Glass Accent Rule -->
+    <line x1="44" y1="218" x2="438" y2="218" stroke="url(#streamGrad)" stroke-opacity="0.45" stroke-width="1.2" />
+
+    <!-- Core Highlights Pills -->
+    <g transform="translate(44, 236)">
+      <rect x="0" y="0" width="84" height="30" rx="8" fill="#0D152B" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1" />
+      <text x="42" y="19" class="mono" font-size="11.5" font-weight="600" fill="#FDE68A" text-anchor="middle">Java 21</text>
+
+      <rect x="92" y="0" width="108" height="30" rx="8" fill="#0D152B" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+      <text x="146" y="19" class="mono" font-size="11.5" font-weight="600" fill="#A7F3D0" text-anchor="middle">Spring Boot</text>
+
+      <rect x="208" y="0" width="96" height="30" rx="8" fill="#0D152B" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" />
+      <text x="256" y="19" class="mono" font-size="11.5" font-weight="600" fill="#BAE6FD" text-anchor="middle">RabbitMQ</text>
+
+      <rect x="312" y="0" width="96" height="30" rx="8" fill="#0D152B" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1" />
+      <text x="360" y="19" class="mono" font-size="11.5" font-weight="600" fill="#DDD6FE" text-anchor="middle">PostgreSQL</text>
     </g>
-    <g fill="#19323A" stroke="#43676B">
-      <rect x="19" y="90" width="100" height="52" rx="9"/>
-      <rect x="166" y="90" width="139" height="52" rx="9"/>
-      <rect x="344" y="90" width="124" height="52" rx="9"/>
-      <rect x="49" y="185" width="146" height="49" rx="9"/>
-      <rect x="292" y="185" width="148" height="49" rx="9"/>
-    </g>
-    <g text-anchor="middle" fill="#DBF3EF" font-size="13" font-weight="bold">
-      <text x="69" y="112">REST API</text><text x="69" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Request layer</text>
-      <text x="235.5" y="112">Spring Boot</text><text x="235.5" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Service layer</text>
-      <text x="406" y="112">RabbitMQ</text><text x="406" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Async events</text>
-      <text x="122" y="205">PostgreSQL</text><text x="122" y="220" font-weight="normal" font-size="10" fill="#9DBABD">Persistence</text>
-      <text x="366" y="205">Redis</text><text x="366" y="220" font-weight="normal" font-size="10" fill="#9DBABD">Caching</text>
-    </g>
+
+    <!-- Location & Graduation Telemetry -->
+    <text x="44" y="302" class="mono" font-size="11.5" fill="#64748B">
+      <tspan fill="#22D3EE">●</tspan> INDORE, INDIA   <tspan fill="#334155">/</tspan>   B.TECH CSE 2027   <tspan fill="#334155">/</tspan>   EVENT-DRIVEN SYSTEMS
+    </text>
   </g>
-  <text x="45" y="315" class="mono" font-size="12" fill="#89A5AF">INDORE, INDIA  /  B.TECH CSE · 2027</text>
+
+  <!-- CENTER ORBITAL TECHNOLOGY HUB (cx=564, cy=180) -->
+  <g id="orbital-hub">
+    <!-- Outer Orbital Track -->
+    <circle cx="564" cy="180" r="94" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6" />
+    <!-- Inner Orbital Track -->
+    <circle cx="564" cy="180" r="60" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Rotating Outer Orbit with Counter-Rotating Upright Badges -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 564 180" to="360 564 180" dur="30s" repeatCount="indefinite" />
+
+      <!-- Node 1: Spring (Top, 564, 86) -->
+      <g transform="translate(564, 86)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="30s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="17" fill="#0D152B" stroke="#10B981" stroke-width="1.3" />
+          <text x="0" y="3.5" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7" text-anchor="middle">SPR</text>
+        </g>
+      </g>
+
+      <!-- Node 2: RabbitMQ (Bottom Right, 645, 227) -->
+      <g transform="translate(645, 227)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="30s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="17" fill="#0D152B" stroke="#F59E0B" stroke-width="1.3" />
+          <text x="0" y="3.5" class="mono" font-size="9.5" font-weight="700" fill="#FCD34D" text-anchor="middle">AMQP</text>
+        </g>
+      </g>
+
+      <!-- Node 3: Docker (Bottom Left, 483, 227) -->
+      <g transform="translate(483, 227)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="30s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="17" fill="#0D152B" stroke="#38BDF8" stroke-width="1.3" />
+          <text x="0" y="3.5" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC" text-anchor="middle">DCK</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Counter-Rotating Inner Orbit with Upright Badges -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 564 180" to="0 564 180" dur="22s" repeatCount="indefinite" />
+
+      <!-- Node 4: PostgreSQL (Right, 624, 180) -->
+      <g transform="translate(624, 180)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="-360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="14.5" fill="#0D152B" stroke="#22D3EE" stroke-width="1.2" />
+          <text x="0" y="3.2" class="mono" font-size="8.5" font-weight="700" fill="#A5F3FC" text-anchor="middle">PG</text>
+        </g>
+      </g>
+
+      <!-- Node 5: Redis (Top Left, 512, 150) -->
+      <g transform="translate(512, 150)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="-360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="14.5" fill="#0D152B" stroke="#EF4444" stroke-width="1.2" />
+          <text x="0" y="3.2" class="mono" font-size="8.5" font-weight="700" fill="#FCA5A5" text-anchor="middle">RDS</text>
+        </g>
+      </g>
+
+      <!-- Node 6: AWS S3 (Bottom, 564, 240) -->
+      <g transform="translate(564, 240)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="-360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="14.5" fill="#0D152B" stroke="#8B5CF6" stroke-width="1.2" />
+          <text x="0" y="3.2" class="mono" font-size="8.5" font-weight="700" fill="#DDD6FE" text-anchor="middle">S3</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Central Glowing Java Core -->
+    <circle cx="564" cy="180" r="32" fill="#091024" stroke="url(#streamGrad)" stroke-width="1.8" />
+    <circle cx="564" cy="180" r="26" fill="#0D152B" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1" />
+    <text x="564" y="177" class="mono" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">JAVA</text>
+    <text x="564" y="191" class="mono" font-size="9.5" font-weight="700" fill="#F59E0B" text-anchor="middle">JDK 21</text>
+  </g>
+
+  <!-- RIGHT PANEL: LIVE JAVA / SPRING BOOT TERMINAL -->
+  <g class="float-term">
+    <rect x="694" y="36" width="468" height="300" rx="15" fill="#020617" fill-opacity="0.72" />
+
+    <g clip-path="url(#termClip)">
+      <rect x="690" y="30" width="468" height="300" fill="#080D1E" fill-opacity="0.95" />
+
+      <!-- Window Title Bar -->
+      <rect x="690" y="30" width="468" height="34" fill="#0E162B" />
+      <line x1="690" y1="64" x2="1158" y2="64" stroke="#1E293B" stroke-width="1" />
+      <circle cx="710" cy="47" r="4.5" fill="#EF4444" />
+      <circle cx="726" cy="47" r="4.5" fill="#F59E0B" />
+      <circle cx="742" cy="47" r="4.5" fill="#10B981" />
+      <text x="760" y="51" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">ForgeAIApplication.java</text>
+
+      <!-- Live Tag -->
+      <rect x="1062" y="38" width="82" height="18" rx="5" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="0.9" />
+      <text x="1103" y="50" class="mono" font-size="9" font-weight="700" fill="#22D3EE" text-anchor="middle">SPRING BOOT</text>
+
+      <!-- Line Numbers -->
+      <g class="mono" font-size="10.5" fill="#475569" text-anchor="end">
+        <text x="716" y="84">1</text>
+        <text x="716" y="102">2</text>
+        <text x="716" y="120">3</text>
+        <text x="716" y="138">4</text>
+        <text x="716" y="156">5</text>
+        <text x="716" y="174">6</text>
+        <text x="716" y="192">7</text>
+        <text x="716" y="210">8</text>
+      </g>
+      <line x1="725" y1="68" x2="725" y2="222" stroke="#1E293B" stroke-width="1" />
+
+      <!-- Highlighted Active Line -->
+      <rect x="726" y="160" width="432" height="19" fill="#22D3EE" fill-opacity="0.07" />
+      <rect x="726" y="160" width="2.5" height="19" fill="#22D3EE" />
+
+      <!-- Java + Spring Boot Code -->
+      <g class="mono" font-size="11.2" xml:space="preserve">
+        <text x="736" y="84" fill="#F59E0B" font-weight="600">@SpringBootApplication</text>
+        <text x="736" y="102"><tspan fill="#A78BFA">public class</tspan> <tspan fill="#38BDF8" font-weight="600">ForgeAIApplication</tspan> <tspan fill="#64748B">{</tspan></text>
+        <text x="736" y="120">  <tspan fill="#A78BFA">public static void</tspan> <tspan fill="#60A5FA">main</tspan><tspan fill="#64748B">(</tspan><tspan fill="#FBBF24">String[]</tspan> <tspan fill="#E2E8F0">args</tspan><tspan fill="#64748B">) {</tspan></text>
+        <text x="736" y="138">    <tspan fill="#FBBF24">SpringApplication</tspan><tspan fill="#64748B">.</tspan><tspan fill="#60A5FA">run</tspan><tspan fill="#64748B">(</tspan><tspan fill="#38BDF8">ForgeAIApplication.class</tspan><tspan fill="#64748B">);</tspan></text>
+        <text x="736" y="156">  <tspan fill="#64748B">}</tspan></text>
+        <text x="736" y="174">  <tspan fill="#F59E0B">@Bean</tspan> <tspan fill="#38BDF8">OutboxRelay</tspan> <tspan fill="#60A5FA">relay</tspan><tspan fill="#64748B">(</tspan><tspan fill="#E2E8F0">RabbitTemplate amqp</tspan><tspan fill="#64748B">) {</tspan></text>
+        <text x="736" y="192">    <tspan fill="#A78BFA">return</tspan> <tspan fill="#E2E8F0">events</tspan> <tspan fill="#22D3EE">-&gt;</tspan> <tspan fill="#E2E8F0">amqp</tspan><tspan fill="#64748B">.</tspan><tspan fill="#34D399">convertAndSend</tspan><tspan fill="#64748B">(</tspan><tspan fill="#E2E8F0">events</tspan><tspan fill="#64748B">);</tspan></text>
+        <text x="736" y="210">  <tspan fill="#64748B">}</tspan> <tspan fill="#64748B">}</tspan></text>
+      </g>
+
+      <!-- Live Terminal Console Section -->
+      <rect x="690" y="226" width="468" height="104" fill="#050814" />
+      <line x1="690" y1="226" x2="1158" y2="226" stroke="#1E293B" stroke-width="1" />
+
+      <text x="708" y="246" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#64748B">TERMINAL  •  LOCALHOST:8080</text>
+      <text x="1142" y="246" class="mono" font-size="9.5" font-weight="600" fill="#10B981" text-anchor="end">● UP (HEALTHY)</text>
+
+      <text x="708" y="268" class="mono" font-size="10.5">
+        <tspan fill="#22D3EE">$</tspan> <tspan fill="#CBD5E1">mvn spring-boot:run -Dspring-boot.run.profiles=mesh</tspan>
+      </text>
+      <text x="708" y="288" class="mono" font-size="10.5">
+        <tspan fill="#10B981">[INFO]</tspan> <tspan fill="#94A3B8">AMQP Exchange:</tspan> <tspan fill="#A78BFA">forgeai.events.exchange</tspan> <tspan fill="#10B981">bound</tspan>
+      </text>
+      <text x="708" y="308" class="mono" font-size="10.5">
+        <tspan fill="#10B981">▶</tspan> <tspan fill="#E2E8F0">Started</tspan> <tspan fill="#38BDF8" font-weight="600">ForgeAIApplication</tspan> <tspan fill="#94A3B8">(JVM 21)</tspan><tspan class="cursor" fill="#22D3EE"> █</tspan>
+      </text>
+    </g>
+
+    <rect x="690.6" y="30.6" width="466.8" height="298.8" rx="13.4" stroke="url(#termBorder)" stroke-width="1.2" />
+  </g>
 </svg>

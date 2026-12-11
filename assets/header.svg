@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Raj Pagare — Java Backend Developer</title>
+  <desc id="desc">Open to software development roles. Java, Spring Boot, microservices and system design.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1822"/><stop offset="1" stop-color="#101D28"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#0D9488" stop-opacity=".25"/><stop offset="1" stop-color="#0D9488" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8DABB8" opacity=".16"/></pattern>
+    <style>
+      text {font-family: Arial, sans-serif}
+      .mono {font-family: Consolas, 'Liberation Mono', monospace}
+      @keyframes status {50% {opacity:.38}}
+      @keyframes stream {to {stroke-dashoffset:-26}}
+      @media (prefers-reduced-motion:no-preference) {
+        .pulse {animation:status 2.6s ease-in-out infinite}
+        .stream {animation:stream 2s linear infinite}
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg)" stroke="#26404A" stroke-width="2"/>
+  <circle cx="1000" cy="165" r="300" fill="url(#halo)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#dots)"/>
+  <rect x="44" y="44" width="251" height="32" rx="16" fill="#103B36" stroke="#246C60"/>
+  <circle class="pulse" cx="61" cy="60" r="5" fill="#6EE7B7"/>
+  <text x="75" y="65" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#A7F3D0">OPEN TO DEVELOPER ROLES</text>
+  <text x="42" y="143" font-size="68" font-weight="700" letter-spacing="-2" fill="#F4F8FA">Raj Pagare</text>
+  <text x="45" y="183" font-size="28" font-weight="bold" fill="#5EEAD4">Java Backend Developer</text>
+  <text x="45" y="213" font-size="17" fill="#BCCDD6">Microservices  ·  Distributed systems  ·  System design</text>
+  <g font-size="15" fill="#DDE9ED" text-anchor="middle">
+    <rect x="45" y="251" width="89" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="89.5" y="272">Java 21</text>
+    <rect x="144" y="251" width="115" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="201.5" y="272">Spring Boot</text>
+    <rect x="269" y="251" width="117" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="327.5" y="272">PostgreSQL</text>
+    <rect x="396" y="251" width="105" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="448.5" y="272">RabbitMQ</text>
+    <rect x="511" y="251" width="83" height="32" rx="8" fill="#192C36" stroke="#36515C"/><text x="552.5" y="272">Docker</text>
+  </g>
+  <path d="M630 42V298" stroke="#49606A" opacity=".55"/>
+  <g transform="translate(665 38)">
+    <text x="0" y="15" font-size="12" letter-spacing="1.7" font-weight="bold" fill="#86B7B5" class="mono">ENGINEERING FOCUS</text>
+    <rect x="0" y="34" width="488" height="222" rx="16" fill="#0D1B24" stroke="#37525D"/>
+    <text x="22" y="62" class="mono" font-size="12" fill="#8EA6AE">01 / BACKEND SYSTEMS</text>
+    <g stroke="#518D89" stroke-width="2" fill="none">
+      <path d="M91 116H166M305 116H344M236 140V177H122V185M236 177H366V185"/>
+      <path class="stream" d="M91 116H166M305 116H344M236 140V177H122V185M236 177H366V185" stroke="#5EEAD4" stroke-dasharray="7 6" opacity=".85"/>
+    </g>
+    <g fill="#19323A" stroke="#43676B">
+      <rect x="19" y="90" width="100" height="52" rx="9"/>
+      <rect x="166" y="90" width="139" height="52" rx="9"/>
+      <rect x="344" y="90" width="124" height="52" rx="9"/>
+      <rect x="49" y="185" width="146" height="49" rx="9"/>
+      <rect x="292" y="185" width="148" height="49" rx="9"/>
+    </g>
+    <g text-anchor="middle" fill="#DBF3EF" font-size="13" font-weight="bold">
+      <text x="69" y="112">REST API</text><text x="69" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Request layer</text>
+      <text x="235.5" y="112">Spring Boot</text><text x="235.5" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Service layer</text>
+      <text x="406" y="112">RabbitMQ</text><text x="406" y="128" font-weight="normal" font-size="10" fill="#9DBABD">Async events</text>
+      <text x="122" y="205">PostgreSQL</text><text x="122" y="220" font-weight="normal" font-size="10" fill="#9DBABD">Persistence</text>
+      <text x="366" y="205">Redis</text><text x="366" y="220" font-weight="normal" font-size="10" fill="#9DBABD">Caching</text>
+    </g>
+  </g>
+  <text x="45" y="315" class="mono" font-size="12" fill="#89A5AF">INDORE, INDIA  /  B.TECH CSE · 2027</text>
+</svg>

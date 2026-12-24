@@ -1,190 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="bpTitle bpDesc" fill="none">
-  <title id="bpTitle">ForgeAI — Swiss Technical Architecture Blueprint</title>
-  <desc id="bpDesc">Dual-plane architectural schematic showing the Copper Java Backend plane and the Emerald Data Science and Applied AI plane for ForgeAI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 310" width="850" height="310" role="img" aria-labelledby="faT faD" fill="none">
+  <title id="faT">ForgeAI Architecture — Dual-Plane Flow</title>
+  <desc id="faD">Clean left-to-right flow showing Spring Cloud API Gateway, 5 Hexagonal Spring Boot Services with PostgreSQL, Outbox, and RabbitMQ DLQ, and Python FastAPI with pgvector and Gemini/Groq Risk Scoring.</desc>
 
   <defs>
-    <pattern id="bpDots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="8" cy="8" r="0.8" fill="#27272A" />
-    </pattern>
+    <linearGradient id="edgeToCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
 
-    <marker id="arrowC" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0,1 L 7,4 L 0,7" fill="none" stroke="#F97316" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <linearGradient id="coreToAi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#2DD4BF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0" />
+    </radialGradient>
+
+    <marker id="arrSky" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 7,4 L 0,7" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     </marker>
 
-    <marker id="arrowE" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0,1 L 7,4 L 0,7" fill="none" stroke="#10B981" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <marker id="arrMint" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 7,4 L 0,7" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     </marker>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="850" height="310" rx="16" />
+    </clipPath>
   </defs>
 
   <style>
-    .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 
-    @keyframes packetC {
-      to { stroke-dashoffset: -28; }
+    @keyframes pulseDash {
+      to { stroke-dashoffset: -24; }
     }
-    @keyframes packetE {
-      to { stroke-dashoffset: -28; }
-    }
-    @keyframes livePulse {
+    @keyframes dotBeat {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.38; }
+      50% { opacity: 0.4; }
     }
-    .flow-c { stroke-dasharray: 5 5; animation: packetC 2.1s linear infinite; }
-    .flow-e { stroke-dasharray: 5 5; animation: packetE 2.3s linear infinite; }
-    .live-dot { animation: livePulse 2.4s ease-in-out infinite; }
+    .stream-sky { stroke-dasharray: 5 5; animation: pulseDash 1.8s linear infinite; }
+    .stream-mint { stroke-dasharray: 5 5; animation: pulseDash 1.8s linear infinite; }
+    .live { animation: dotBeat 2.4s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .flow-c, .flow-e, .live-dot { animation: none !important; }
+      .stream-sky, .stream-mint, .live { animation: none !important; }
     }
   </style>
 
-  <!-- Obsidian Canvas with #18181B Dot Grid -->
-  <rect x="0" y="0" width="1200" height="420" rx="14" fill="#0A0A0B" />
-  <rect x="0" y="0" width="1200" height="420" rx="14" fill="url(#bpDots)" />
-  <rect x="0.5" y="0.5" width="1199" height="419" rx="13.5" stroke="#27272A" stroke-width="1" />
+  <!-- Main Card Container (#161B22) -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="850" height="310" fill="#161B22" />
+    <rect x="0" y="0" width="850" height="310" fill="url(#topGlow)" />
 
-  <!-- Blueprint Title Strip -->
-  <rect x="0.5" y="0.5" width="1199" height="42" rx="13.5" fill="#111114" />
-  <rect x="0.5" y="28" width="1199" height="14.5" fill="#111114" />
-  <line x1="0" y1="42.5" x2="1200" y2="42.5" stroke="#27272A" stroke-width="1" />
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="850" height="48" fill="#0D1117" fill-opacity="0.72" />
+    <line x1="0" y1="48" x2="850" y2="48" stroke="#30363D" stroke-width="1" />
+    <circle cx="26" cy="24" r="4.5" fill="#38BDF8" class="live" />
+    <text x="40" y="29" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">ForgeAI — System Architecture</text>
 
-  <circle cx="24" cy="21" r="3.6" fill="#F97316" class="live-dot" />
-  <text x="38" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FAFAFA">SCHEMATIC 01 // FORGEAI DUAL-PLANE ARCHITECTURE</text>
-
-  <!-- Legend -->
-  <rect x="854" y="16" width="10" height="10" rx="2" fill="#F97316" />
-  <text x="870" y="25" class="mono" font-size="9.5" font-weight="600" fill="#A1A1AA">JAVA SYSTEMS PLANE</text>
-  <rect x="1014" y="16" width="10" height="10" rx="2" fill="#10B981" />
-  <text x="1030" y="25" class="mono" font-size="9.5" font-weight="600" fill="#A1A1AA">AI &amp; DATA SCIENCE</text>
-
-  <!-- ====================================================================== -->
-  <!-- PLANE A (TOP): COPPER PLANE — JAVA BACKEND & EVENT MESH (y=60..248)     -->
-  <!-- ====================================================================== -->
-  <rect x="20" y="60" width="1160" height="188" rx="10" fill="#111114" fill-opacity="0.92" stroke="#F97316" stroke-opacity="0.38" stroke-width="1" />
-  <line x1="36" y1="60.5" x2="148" y2="60.5" stroke="#F97316" stroke-width="2" />
-  <text x="36" y="81" class="mono" font-size="10" font-weight="700" letter-spacing="1.1" fill="#FB923C">PLANE A · JAVA BACKEND &amp; EVENT MESH (PRIMARY)</text>
-  <text x="1162" y="81" class="mono" font-size="9.2" fill="#71717A" text-anchor="end">HEXAGONAL ARCHITECTURE · DOCKER COMPOSE</text>
-
-  <!-- Orthogonal Flow Arrows (Plane A, drawn cleanly below cards) -->
-  <!-- Gateway -> Services -->
-  <path d="M 244,158 H 276" stroke="#F97316" stroke-width="1.5" marker-end="url(#arrowC)" class="flow-c" />
-  <!-- Services -> Postgres/Outbox -->
-  <path d="M 656,158 H 690" stroke="#F97316" stroke-width="1.5" marker-end="url(#arrowC)" class="flow-c" />
-  <!-- Outbox -> RabbitMQ -->
-  <path d="M 906,158 H 940" stroke="#F97316" stroke-width="1.5" marker-end="url(#arrowC)" class="flow-c" />
-
-  <!-- Cross-Plane Hand-Off: AI Service & RabbitMQ -> Emerald Plane B (clean vertical orthogonal drops) -->
-  <path d="M 1052,224 V 262 H 168 V 274" stroke="#10B981" stroke-width="1.5" marker-end="url(#arrowE)" class="flow-e" />
-
-  <!-- Mask label on cross-plane line -->
-  <rect x="498" y="252" width="218" height="18" rx="4" fill="#0A0A0B" stroke="#27272A" stroke-width="0.9" />
-  <text x="607" y="264" class="mono" font-size="8.6" font-weight="600" fill="#34D399" text-anchor="middle">ASYNC EVENTS &amp; SYNC → AI PIPELINE</text>
-
-  <!-- NODE A1: SPRING CLOUD API GATEWAY -->
-  <g transform="translate(36, 98)">
-    <rect x="0" y="0" width="208" height="126" rx="8" fill="#151519" stroke="#F97316" stroke-opacity="0.55" stroke-width="1" />
-    <text x="14" y="24" class="mono" font-size="9" font-weight="700" fill="#FB923C">01 · EDGE GATEWAY</text>
-    <text x="14" y="45" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">Spring Cloud Gateway</text>
-    <text x="14" y="62" class="mono" font-size="9.5" fill="#71717A">Port :8080 · WebFlux</text>
-    <line x1="14" y1="74" x2="194" y2="74" stroke="#27272A" />
-    <text x="14" y="92" class="sans" font-size="10.5" fill="#A1A1AA">• RS256 JWT / JWKS verify</text>
-    <text x="14" y="109" class="sans" font-size="10.5" fill="#A1A1AA">• Redis rate limit &amp; revoke</text>
+    <!-- Crisp Legend -->
+    <circle cx="626" cy="24" r="4" fill="#6366F1" />
+    <text x="636" y="28.5" class="sans" font-size="13" font-weight="500" fill="#C9D1D9">Java Core</text>
+    <circle cx="722" cy="24" r="4" fill="#2DD4BF" />
+    <text x="732" y="28.5" class="sans" font-size="13" font-weight="500" fill="#C9D1D9">AI &amp; Data</text>
   </g>
 
-  <!-- NODE A2: 5 HEXAGONAL SPRING BOOT SERVICES -->
-  <g transform="translate(278, 98)">
-    <rect x="0" y="0" width="378" height="126" rx="8" fill="#151519" stroke="#3F3F46" stroke-width="1" />
-    <text x="14" y="24" class="mono" font-size="9" font-weight="700" fill="#FB923C">02 · 5 BOUNDED-CONTEXT SERVICES</text>
-    <text x="364" y="24" class="mono" font-size="8.6" fill="#71717A" text-anchor="end">HEXAGONAL</text>
+  <rect x="0.75" y="0.75" width="848.5" height="308.5" rx="15.25" stroke="#30363D" stroke-width="1.2" />
 
-    <!-- 5 Compact Sub-Cards (2 top? No, 3 top + 2 bottom balanced!) -->
-    <g transform="translate(14, 38)" class="mono" font-size="9.4" font-weight="600" text-anchor="middle">
-      <rect x="0" y="0" width="110" height="32" rx="6" fill="#0D0D10" stroke="#F97316" stroke-opacity="0.38" />
-      <text x="55" y="19.5" fill="#FAFAFA">Identity</text>
+  <!-- ANIMATED LEFT-TO-RIGHT CONNECTORS (SOLID BASE + ANIMATED FLOW) -->
+  <line x1="202" y1="152" x2="232" y2="152" stroke="#30363D" stroke-width="2" />
+  <line x1="532" y1="152" x2="562" y2="152" stroke="#30363D" stroke-width="2" />
+  <line x1="202" y1="152" x2="232" y2="152" stroke="url(#edgeToCore)" stroke-width="2" marker-end="url(#arrSky)" class="stream-sky" />
+  <line x1="532" y1="152" x2="562" y2="152" stroke="url(#coreToAi)" stroke-width="2" marker-end="url(#arrMint)" class="stream-mint" />
 
-      <rect x="120" y="0" width="110" height="32" rx="6" fill="#0D0D10" stroke="#F97316" stroke-opacity="0.38" />
-      <text x="175" y="19.5" fill="#FAFAFA">Project</text>
+  <!-- COLUMN 1: EDGE (x=24, w=178, y=72, h=162) -->
+  <g transform="translate(24, 72)">
+    <rect x="0" y="0" width="178" height="162" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.1" />
+    <rect x="0" y="0" width="178" height="4" rx="2" fill="#6366F1" />
 
-      <rect x="240" y="0" width="110" height="32" rx="6" fill="#0D0D10" stroke="#F97316" stroke-opacity="0.38" />
-      <text x="295" y="19.5" fill="#FAFAFA">Source Control</text>
+    <text x="16" y="30" class="mono" font-size="12" font-weight="700" fill="#818CF8">EDGE</text>
+    <text x="16" y="54" class="sans" font-size="16" font-weight="700" fill="#F0F6FC">API Gateway</text>
+    <text x="16" y="74" class="sans" font-size="13" fill="#8B949E">Spring Cloud</text>
 
-      <rect x="0" y="42" width="170" height="32" rx="6" fill="#0D0D10" stroke="#F97316" stroke-opacity="0.38" />
-      <text x="85" y="61.5" fill="#FAFAFA">Testing (JUnit / CI)</text>
+    <line x1="16" y1="90" x2="162" y2="90" stroke="#30363D" />
 
-      <rect x="180" y="42" width="170" height="32" rx="6" fill="#0E1A16" stroke="#10B981" stroke-opacity="0.55" />
-      <text x="265" y="61.5" fill="#34D399">AI Analysis (:8084)</text>
-    </g>
+    <rect x="16" y="102" width="146" height="22" rx="5" fill="#161B22" stroke="#30363D" />
+    <text x="89" y="117.5" class="mono" font-size="12" fill="#C9D1D9" text-anchor="middle">RS256 JWT</text>
+
+    <rect x="16" y="130" width="146" height="22" rx="5" fill="#161B22" stroke="#30363D" />
+    <text x="89" y="145.5" class="mono" font-size="12" fill="#C9D1D9" text-anchor="middle">Redis Limit</text>
   </g>
 
-  <!-- NODE A3: ISOLATED POSTGRES DBS + TRANSACTIONAL OUTBOX -->
-  <g transform="translate(692, 98)">
-    <rect x="0" y="0" width="214" height="126" rx="8" fill="#151519" stroke="#F97316" stroke-opacity="0.45" stroke-width="1" />
-    <text x="14" y="24" class="mono" font-size="9" font-weight="700" fill="#FB923C">03 · PERSISTENCE &amp; OUTBOX</text>
-    <rect x="14" y="38" width="186" height="34" rx="6" fill="#0D0D10" stroke="#27272A" />
-    <text x="107" y="54" class="mono" font-size="9.5" font-weight="700" fill="#FAFAFA" text-anchor="middle">Isolated PostgreSQL DBs</text>
-    <text x="107" y="66" class="sans" font-size="8.6" fill="#71717A" text-anchor="middle">Per-service ACID boundaries</text>
+  <!-- COLUMN 2: JAVA CORE (x=236, w=296, y=72, h=162) -->
+  <g transform="translate(236, 72)">
+    <rect x="0" y="0" width="296" height="162" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="296" height="4" rx="2" fill="url(#edgeToCore)" />
 
-    <rect x="14" y="80" width="186" height="34" rx="6" fill="#1A1512" stroke="#F97316" stroke-opacity="0.4" />
-    <text x="107" y="96" class="mono" font-size="9.5" font-weight="700" fill="#FDBA74" text-anchor="middle">Transactional Outbox</text>
-    <text x="107" y="108" class="sans" font-size="8.6" fill="#A1A1AA" text-anchor="middle">Atomic write + relay publisher</text>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#38BDF8">JAVA CORE</text>
+    <text x="18" y="54" class="sans" font-size="16" font-weight="700" fill="#F0F6FC">5 Spring Boot Services</text>
+    <text x="18" y="74" class="sans" font-size="13" fill="#8B949E">Hexagonal Architecture</text>
+
+    <line x1="18" y1="90" x2="278" y2="90" stroke="#30363D" />
+
+    <rect x="18" y="102" width="260" height="22" rx="5" fill="#161B22" stroke="#30363D" />
+    <text x="148" y="117.5" class="mono" font-size="12" fill="#C9D1D9" text-anchor="middle">PostgreSQL + Outbox</text>
+
+    <rect x="18" y="130" width="260" height="22" rx="5" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.4" />
+    <text x="148" y="145.5" class="mono" font-size="12" fill="#7DD3FC" text-anchor="middle">RabbitMQ Topic + DLQ</text>
   </g>
 
-  <!-- NODE A4: RABBITMQ TOPIC EXCHANGE & DLQ -->
-  <g transform="translate(942, 98)">
-    <rect x="0" y="0" width="220" height="126" rx="8" fill="#151519" stroke="#F97316" stroke-opacity="0.55" stroke-width="1" />
-    <text x="14" y="24" class="mono" font-size="9" font-weight="700" fill="#FB923C">04 · RABBITMQ MESH</text>
-    <rect x="14" y="38" width="192" height="34" rx="6" fill="#0D0D10" stroke="#F97316" stroke-opacity="0.35" />
-    <text x="110" y="54" class="mono" font-size="9.2" font-weight="700" fill="#FAFAFA" text-anchor="middle">forgeai.events.exchange</text>
-    <text x="110" y="66" class="sans" font-size="8.6" fill="#71717A" text-anchor="middle">Topic Exchange (:5672)</text>
+  <!-- COLUMN 3: AI & DATA ENGINE (x=566, w=260, y=72, h=162) -->
+  <g transform="translate(566, 72)">
+    <rect x="0" y="0" width="260" height="162" rx="12" fill="#0D1117" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#coreToAi)" />
 
-    <rect x="14" y="80" width="192" height="34" rx="6" fill="#0D0D10" stroke="#3F3F46" />
-    <text x="110" y="96" class="mono" font-size="9.2" font-weight="700" fill="#FB923C" text-anchor="middle">DLX / forgeai.events.dlq</text>
-    <text x="110" y="108" class="sans" font-size="8.6" fill="#A1A1AA" text-anchor="middle">Dead-Letter Queue &amp; Retries</text>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#2DD4BF">AI &amp; DATA ENGINE</text>
+    <text x="18" y="54" class="sans" font-size="16" font-weight="700" fill="#F0F6FC">Python FastAPI</text>
+    <text x="18" y="74" class="sans" font-size="13" fill="#8B949E">Semantic Risk Pipeline</text>
+
+    <line x1="18" y1="90" x2="242" y2="90" stroke="#30363D" />
+
+    <rect x="18" y="102" width="224" height="22" rx="5" fill="#161B22" stroke="#30363D" />
+    <text x="130" y="117.5" class="mono" font-size="12" fill="#C9D1D9" text-anchor="middle">AST + pgvector</text>
+
+    <rect x="18" y="130" width="224" height="22" rx="5" fill="#161B22" stroke="#2DD4BF" stroke-opacity="0.4" />
+    <text x="130" y="145.5" class="mono" font-size="12" fill="#5EEAD4" text-anchor="middle">Gemini / Groq Scoring</text>
   </g>
 
-  <!-- ====================================================================== -->
-  <!-- PLANE B (BOTTOM): EMERALD PLANE — DATA SCIENCE & APPLIED AI (y=276..400)-->
-  <!-- ====================================================================== -->
-  <rect x="20" y="276" width="1160" height="124" rx="10" fill="#111114" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
-  <line x1="36" y1="276.5" x2="148" y2="276.5" stroke="#10B981" stroke-width="2" />
-  <text x="36" y="296" class="mono" font-size="10" font-weight="700" letter-spacing="1.1" fill="#34D399">PLANE B · DATA SCIENCE &amp; APPLIED AI PIPELINE (SECONDARY)</text>
-  <text x="1162" y="296" class="mono" font-size="9.2" fill="#71717A" text-anchor="end">PYTHON 3.11 · FASTAPI · PGVECTOR</text>
-
-  <!-- Plane B Horizontal Flow Arrows -->
-  <path d="M 300,348 H 332" stroke="#10B981" stroke-width="1.5" marker-end="url(#arrowE)" class="flow-e" />
-  <path d="M 596,348 H 628" stroke="#10B981" stroke-width="1.5" marker-end="url(#arrowE)" class="flow-e" />
-  <path d="M 892,348 H 924" stroke="#10B981" stroke-width="1.5" marker-end="url(#arrowE)" class="flow-e" />
-
-  <!-- NODE B1: FASTAPI AI ENGINE -->
-  <g transform="translate(36, 310)">
-    <rect x="0" y="0" width="264" height="76" rx="8" fill="#0E1A16" stroke="#10B981" stroke-opacity="0.45" />
-    <text x="16" y="22" class="mono" font-size="9" font-weight="700" fill="#34D399">STAGE 01 · INGESTION</text>
-    <text x="16" y="43" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">Python FastAPI AI Engine</text>
-    <text x="16" y="61" class="mono" font-size="9.5" fill="#A1A1AA">Commit diff &amp; repository sync</text>
-  </g>
-
-  <!-- NODE B2: AST CHUNKING & EMBEDDINGS -->
-  <g transform="translate(334, 310)">
-    <rect x="0" y="0" width="262" height="76" rx="8" fill="#151519" stroke="#10B981" stroke-opacity="0.38" />
-    <text x="16" y="22" class="mono" font-size="9" font-weight="700" fill="#34D399">STAGE 02 · REPRESENTATION</text>
-    <text x="16" y="43" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">AST Chunking &amp; Embeddings</text>
-    <text x="16" y="61" class="mono" font-size="9.5" fill="#A1A1AA">Semantic code symbol graph</text>
-  </g>
-
-  <!-- NODE B3: PGVECTOR COSINE SIMILARITY -->
-  <g transform="translate(630, 310)">
-    <rect x="0" y="0" width="262" height="76" rx="8" fill="#151519" stroke="#10B981" stroke-opacity="0.38" />
-    <text x="16" y="22" class="mono" font-size="9" font-weight="700" fill="#34D399">STAGE 03 · RETRIEVAL</text>
-    <text x="16" y="43" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">PostgreSQL pgvector</text>
-    <text x="16" y="61" class="mono" font-size="9.5" fill="#A1A1AA">Cosine-similarity impact lookup</text>
-  </g>
-
-  <!-- NODE B4: GEMINI / GROQ RISK SCORING -->
-  <g transform="translate(926, 310)">
-    <rect x="0" y="0" width="236" height="76" rx="8" fill="#0E1A16" stroke="#10B981" stroke-opacity="0.55" />
-    <text x="16" y="22" class="mono" font-size="9" font-weight="700" fill="#34D399">STAGE 04 · REASONING</text>
-    <text x="16" y="43" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">Gemini / Groq LLMs</text>
-    <text x="16" y="61" class="mono" font-size="9.5" fill="#A1A1AA">Weighted risk &amp; security score</text>
-  </g>
+  <!-- BOTTOM TRACEABILITY STRIP (y=252, h=40) -->
+  <rect x="24" y="252" width="802" height="38" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <text x="425" y="276" class="sans" font-size="13" font-weight="500" fill="#C9D1D9" text-anchor="middle">
+    Requirements  <tspan fill="#6366F1">→</tspan>  Commits &amp; PRs  <tspan fill="#38BDF8">→</tspan>  Outbox / AMQP  <tspan fill="#38BDF8">→</tspan>  JUnit Tests  <tspan fill="#2DD4BF">→</tspan>  AI Risk Score
+  </text>
 </svg>

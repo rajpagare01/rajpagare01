@@ -1,158 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hTitle hDesc" fill="none">
-  <title id="hTitle">Raj Pagare — Java Backend Engineer</title>
-  <desc id="hDesc">Obsidian and Copper editorial Bento hero showcasing Raj Pagare, 70% Java Backend and Distributed Systems and 30% Data Science and Applied AI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" width="850" height="230" role="img" aria-labelledby="hdrT hdrD" fill="none">
+  <title id="hdrT">Raj Pagare — Java Backend Engineer</title>
+  <desc id="hdrD">Glassmorphic GitHub dark hero banner for Raj Pagare, Java Backend Engineer with Data Science and Applied AI expertise.</desc>
 
   <defs>
-    <pattern id="microDot" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.8" fill="#27272A" />
-    </pattern>
+    <!-- Soft Indigo-to-Sky Ambient Wash (Top-Right) -->
+    <radialGradient id="washIndigo" cx="84%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
 
-    <linearGradient id="shimmerCopper" x1="-100%" y1="0" x2="200%" y2="0">
-      <stop offset="0%" stop-color="#F97316" />
-      <stop offset="50%" stop-color="#FB923C" />
-      <stop offset="100%" stop-color="#F97316" />
+    <radialGradient id="washMint" cx="76%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Shimmer Top Border -->
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="850" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30363D" />
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.5" />
+      <stop offset="78%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.35" />
     </linearGradient>
 
-    <linearGradient id="shimmerEmerald" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#10B981" />
-      <stop offset="100%" stop-color="#34D399" />
+    <linearGradient id="shimmerBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#2DD4BF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
     </linearGradient>
 
-    <clipPath id="barClipC">
-      <rect x="0" y="0" width="268" height="8" rx="4" />
+    <linearGradient id="ringOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <linearGradient id="ringInner" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="850" height="230" rx="16" />
     </clipPath>
 
-    <clipPath id="barClipE">
-      <rect x="0" y="0" width="115" height="8" rx="4" />
+    <clipPath id="topEdgeClip">
+      <rect x="16" y="0" width="818" height="3" rx="1.5" />
     </clipPath>
   </defs>
 
   <style>
-    .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 
-    @keyframes statusBreath {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.38; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
     }
-    @keyframes barSheenC {
-      0% { transform: translateX(-80px); opacity: 0; }
-      25% { opacity: 0.22; }
-      75% { opacity: 0.22; }
-      100% { transform: translateX(300px); opacity: 0; }
+    @keyframes borderSweep {
+      0% { transform: translateX(-220px); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateX(850px); opacity: 0; }
     }
-    @keyframes barSheenE {
-      0% { transform: translateX(-50px); opacity: 0; }
-      25% { opacity: 0.22; }
-      75% { opacity: 0.22; }
-      100% { transform: translateX(150px); opacity: 0; }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
-    .status-dot { animation: statusBreath 2.6s ease-in-out infinite; }
-    .sheen-c { animation: barSheenC 4.8s ease-in-out infinite; }
-    .sheen-e { animation: barSheenE 4.8s ease-in-out 1.4s infinite; }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    .dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .shimmer { animation: borderSweep 6.5s ease-in-out infinite; }
+    .orbit-cw { transform-box: view-box; transform-origin: 0px 0px; animation: spinSlow 28s linear infinite; }
+    .orbit-ccw { transform-box: view-box; transform-origin: 0px 0px; animation: spinRev 22s linear infinite; }
+    .glow-node { animation: nodeGlow 3s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .status-dot, .sheen-c, .sheen-e { animation: none !important; }
+      .dot, .shimmer, .orbit-cw, .orbit-ccw, .glow-node { animation: none !important; }
     }
   </style>
 
-  <!-- Matte Obsidian Canvas -->
-  <rect x="0" y="0" width="1200" height="320" rx="14" fill="#0A0A0B" />
-  <rect x="0" y="0" width="1200" height="320" rx="14" fill="url(#microDot)" opacity="0.7" />
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" stroke="#18181B" stroke-width="1" />
+  <!-- Clipped Base Surface -->
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="850" height="230" fill="#0D1117" />
+    <rect x="0" y="0" width="850" height="230" fill="url(#washIndigo)" />
+    <rect x="0" y="0" width="850" height="230" fill="url(#washMint)" />
 
-  <!-- MODULE 1: LEFT MAIN TILE (~62% width: x=16, w=724, h=288) -->
-  <g transform="translate(16, 16)">
-    <rect x="0" y="0" width="724" height="288" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <!-- Subtle Top Architectural Accent Tick -->
-    <line x1="28" y1="0.5" x2="112" y2="0.5" stroke="#F97316" stroke-width="2" />
-    <line x1="118" y1="0.5" x2="154" y2="0.5" stroke="#10B981" stroke-width="2" />
-
-    <!-- Eyebrow Metadata -->
-    <text x="36" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#71717A">INDORE, IN  ·  B.TECH CSE '27</text>
-    <text x="688" y="42" class="mono" font-size="10" font-weight="500" letter-spacing="1.1" fill="#52525B" text-anchor="end">PORTFOLIO // V4</text>
-
-    <!-- Corner Blueprint Registration Mark -->
-    <g stroke="#3F3F46" stroke-width="1">
-      <line x1="680" y1="252" x2="692" y2="252" />
-      <line x1="686" y1="246" x2="686" y2="258" />
+    <!-- Very subtle diagonal grid lines -->
+    <g stroke="#30363D" stroke-opacity="0.22" stroke-width="1">
+      <line x1="600" y1="0" x2="600" y2="230" />
+      <line x1="670" y1="0" x2="670" y2="230" />
+      <line x1="740" y1="0" x2="740" y2="230" />
+      <line x1="810" y1="0" x2="810" y2="230" />
+      <line x1="580" y1="58" x2="850" y2="58" />
+      <line x1="580" y1="115" x2="850" y2="115" />
+      <line x1="580" y1="172" x2="850" y2="172" />
     </g>
 
-    <!-- Crisp Solid Display Title -->
-    <text x="34" y="116" class="sans" font-size="62" font-weight="700" letter-spacing="-2.4" fill="#FAFAFA">Raj Pagare</text>
-
-    <!-- Dual-Domain Headline -->
-    <text x="36" y="154" class="sans" font-size="19" font-weight="600" fill="#E4E4E7">
-      Java Backend Engineer <tspan fill="#52525B" font-weight="400">·</tspan> <tspan fill="#FB923C">Distributed Systems</tspan> <tspan fill="#71717A">&amp;</tspan> <tspan fill="#34D399">Applied AI / Data Science</tspan>
-    </text>
-
-    <!-- 1-Line Engineering Thesis -->
-    <text x="36" y="185" class="sans" font-size="14.5" font-weight="400" fill="#A1A1AA">
-      Designing event-driven Spring Boot microservices grounded in reliable data pipelines &amp; applied AI.
-    </text>
-
-    <!-- Hairline Divider -->
-    <line x1="36" y1="212" x2="688" y2="212" stroke="#27272A" stroke-width="1" />
-
-    <!-- Subtle Emerald Status Pill -->
-    <rect x="36" y="232" width="346" height="32" rx="6" fill="#0D1915" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
-    <circle cx="54" cy="248" r="3.6" fill="#10B981" class="status-dot" />
-    <text x="68" y="252" class="sans" font-size="12.5" font-weight="500" fill="#D1FAE5">Open to Backend &amp; Data/AI Engineering Roles</text>
-
-    <!-- Quiet Secondary Location Tag -->
-    <text x="404" y="252" class="mono" font-size="10.5" fill="#71717A">AITR Indore (2023–2027)</text>
-  </g>
-
-  <!-- MODULE 2: RIGHT-TOP TILE — DOMAIN FOCUS METER (x=756, y=16, w=428, h=148) -->
-  <g transform="translate(756, 16)">
-    <rect x="0" y="0" width="428" height="148" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <line x1="24" y1="0.5" x2="88" y2="0.5" stroke="#3F3F46" stroke-width="1.5" />
-
-    <text x="24" y="30" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#71717A">00 // DOMAIN FOCUS METER</text>
-
-    <!-- Primary Meter: 70% Copper -->
-    <g transform="translate(24, 52)">
-      <text x="0" y="0" class="mono" font-size="10.2" font-weight="600" fill="#FAFAFA">JAVA BACKEND &amp; SYSTEMS</text>
-      <text x="380" y="0" class="mono" font-size="10.2" font-weight="700" fill="#FB923C" text-anchor="end">70%</text>
-      <rect x="0" y="10" width="380" height="8" rx="4" fill="#1C1C21" />
-      <g transform="translate(0, 10)" clip-path="url(#barClipC)">
-        <rect x="0" y="0" width="268" height="8" rx="4" fill="url(#shimmerCopper)" />
-        <rect x="0" y="0" width="60" height="8" fill="#FAFAFA" opacity="0" class="sheen-c" />
-      </g>
-    </g>
-
-    <!-- Secondary Meter: 30% Emerald -->
-    <g transform="translate(24, 100)">
-      <text x="0" y="0" class="mono" font-size="10.2" font-weight="600" fill="#FAFAFA">DATA SCIENCE &amp; APPLIED AI</text>
-      <text x="380" y="0" class="mono" font-size="10.2" font-weight="700" fill="#34D399" text-anchor="end">30%</text>
-      <rect x="0" y="10" width="380" height="8" rx="4" fill="#1C1C21" />
-      <g transform="translate(0, 10)" clip-path="url(#barClipE)">
-        <rect x="0" y="0" width="115" height="8" rx="4" fill="url(#shimmerEmerald)" />
-        <rect x="0" y="0" width="40" height="8" fill="#FAFAFA" opacity="0" class="sheen-e" />
-      </g>
+    <!-- Animated Shimmer Border Accent along Top Edge -->
+    <g clip-path="url(#topEdgeClip)">
+      <rect x="0" y="0" width="220" height="2.2" fill="url(#shimmerBeam)" opacity="0" class="shimmer" />
     </g>
   </g>
 
-  <!-- MODULE 3: RIGHT-BOTTOM TILE — QUICK TELEMETRY GRID (x=756, y=180, w=428, h=124) -->
-  <g transform="translate(756, 180)">
-    <rect x="0" y="0" width="428" height="124" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <text x="24" y="28" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#71717A">QUICK TELEMETRY</text>
-    <line x1="0" y1="40" x2="428" y2="40" stroke="#27272A" stroke-width="1" />
+  <!-- Outer Rounded Hairline Frame -->
+  <rect x="0.75" y="0.75" width="848.5" height="228.5" rx="15.25" stroke="url(#borderGrad)" stroke-width="1.2" />
 
-    <!-- Vertical Hairlines Splitting 3 Equal Cells -->
-    <line x1="142" y1="40" x2="142" y2="124" stroke="#27272A" stroke-width="1" />
-    <line x1="286" y1="40" x2="286" y2="124" stroke="#27272A" stroke-width="1" />
+  <!-- LEFT: CLEAN, SPACIOUS IDENTITY -->
+  <g transform="translate(36, 0)">
+    <!-- Status Pill -->
+    <rect x="0" y="26" width="298" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <circle cx="17" cy="40" r="4" fill="#34D399" class="dot" />
+    <text x="30" y="44.5" class="sans" font-size="13" font-weight="500" fill="#C9D1D9">Open to Java Backend &amp; Data/AI Roles</text>
 
-    <!-- Cell 1: 500+ LeetCode -->
-    <text x="24" y="80" class="sans" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#FB923C">500+</text>
-    <text x="24" y="102" class="mono" font-size="9.8" fill="#A1A1AA">LeetCode DSA</text>
+    <!-- Display Name (44px) -->
+    <text x="-1" y="106" class="sans" font-size="46" font-weight="800" letter-spacing="-1.4" fill="#F0F6FC">Raj Pagare</text>
 
-    <!-- Cell 2: Java 21 & Python -->
-    <text x="162" y="78" class="sans" font-size="20" font-weight="700" letter-spacing="-0.5" fill="#FAFAFA">Java 21</text>
-    <text x="162" y="102" class="mono" font-size="9.8" fill="#34D399">&amp; Python</text>
+    <!-- Dual-Domain Subtitle -->
+    <text x="0" y="138" class="sans" font-size="17" font-weight="600">
+      <tspan fill="#38BDF8">Java Backend Engineer</tspan>
+      <tspan fill="#484F58">  ·  </tspan>
+      <tspan fill="#2DD4BF">Data Science &amp; Applied AI</tspan>
+    </text>
 
-    <!-- Cell 3: AITR '27 -->
-    <text x="306" y="78" class="sans" font-size="20" font-weight="700" letter-spacing="-0.5" fill="#FAFAFA">AITR '27</text>
-    <text x="306" y="102" class="mono" font-size="9.8" fill="#A1A1AA">Indore, IN</text>
+    <!-- 1-Line Tagline -->
+    <text x="0" y="168" class="sans" font-size="13.5" font-weight="400" fill="#8B949E">
+      Building fault-tolerant Spring Boot microservices and AI-powered analytics systems.
+    </text>
+
+    <!-- Education & Location -->
+    <text x="0" y="198" class="sans" font-size="13" font-weight="400" fill="#8B949E">
+      B.Tech CSE (2023–2027), AITR Indore  <tspan fill="#484F58">·</tspan>  Indore, India
+    </text>
+  </g>
+
+  <!-- RIGHT: MINIMAL DUAL-RING GEOMETRIC EMBLEM (BACKEND + AI/DATA) -->
+  <g transform="translate(718, 115)">
+    <!-- Soft glass disk -->
+    <circle cx="0" cy="0" r="78" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1" />
+
+    <!-- Outer Indigo/Sky Ring (Backend) -->
+    <g class="orbit-cw">
+      <circle cx="0" cy="0" r="64" stroke="url(#ringOuter)" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="10 8" />
+      <circle cx="0" cy="-64" r="5" fill="#6366F1" class="glow-node" />
+      <circle cx="55.4" cy="32" r="4.5" fill="#38BDF8" class="glow-node" />
+      <circle cx="-55.4" cy="32" r="4.5" fill="#58A6FF" class="glow-node" />
+    </g>
+
+    <!-- Inner Teal/Mint Ring (AI / Data) -->
+    <g class="orbit-ccw">
+      <circle cx="0" cy="0" r="42" stroke="url(#ringInner)" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="7 6" />
+      <circle cx="42" cy="0" r="4" fill="#2DD4BF" />
+      <circle cx="-42" cy="0" r="4" fill="#38BDF8" />
+    </g>
+
+    <!-- Clean Geometric Core Node -->
+    <circle cx="0" cy="0" r="24" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+    <text x="0" y="5" class="mono" font-size="13" font-weight="700" fill="#F0F6FC" text-anchor="middle">70/30</text>
   </g>
 </svg>
